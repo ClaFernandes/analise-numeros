@@ -1,0 +1,71 @@
+body {
+    background: rgb(70, 142, 236);
+    font: normal 15pt Arial;
+    text-align: center;
+}
+
+header {
+    color: white;
+    text-align: center;
+}
+
+section {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    width: 500px;
+    margin: auto;
+    box-shadow: 3px 3px 10px rgb(0, 0, 0, 0.35);
+}
+
+label {
+    font-size: 20px;
+}
+
+#fnum {
+    height: 35px;
+    padding: 5px;
+    width: 120px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-top: 8px;
+}
+
+#flista {
+    width: 50%;
+    margin-top: 15px;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: #fafafa;
+}
+
+.btn {
+    font-size: 18px;
+    padding: 14px 24px;
+    cursor: pointer;
+    border: none;
+    background-color: #4a90e2;
+    color: white;
+    border-radius: 10px;
+    transition: 0.3s ease;
+    margin-top: 12px;
+    width: 60%;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.btn:hover {
+    background-color: #3a7bd5;
+    transform: scale(1.02);
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+footer {
+    color: white;
+    text-align: center;
+    font-style: italic;
+}
